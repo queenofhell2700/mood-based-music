@@ -1,0 +1,28 @@
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  padding: 20px;
+  transition: background-color 0.3s ease;
+}
+
+button {
+  margin: 5px;
+  padding: 10px 15px;
+  font-size: 16px;
+  cursor: pointer;
+  border: none;
+  border-radius: 5px;
+  color: white;
+}
+
+.happy { background-color: #FFD700; }
+.sad { background-color: #1E90FF; }
+.chill { background-color: #9370DB; }
+.angry { background-color: #FF4500; }
+
+#playlist {
+  list-style: none;
+  padding: 0;
+  margin-top: 20px;
+  font-size: 18px;
+}
